@@ -1,9 +1,1 @@
-Welcome to the LiFT wiki
-========================
-
-.. math::
-  \begin{array}{ll}
-    \mbox{minimize} & c^T x \\
-    \mbox{subject to} & Ax \leq b \\
-    &x_i \in \mathcal{C}_i \;\;\text{for all} ~i\in \{1,2,...,I\}
-  \end{array}
+Welcome to LiFT homepage
